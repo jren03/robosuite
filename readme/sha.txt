@@ -1,0 +1,5 @@
+Compatibility branch: compat/mimicgen-stack
+Fork remote: https://github.com/jren03/robosuite
+Original upstream repo: https://github.com/ARISE-Initiative/robosuite
+Original upstream commit: b9d8d3de5e3dfd1724f4a0e6555246c460407daa
+Reason: MimicGen-compatible robosuite pin.
