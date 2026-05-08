@@ -6,5 +6,6 @@ from robosuite.wrappers.visualization_wrapper import VisualizationWrapper
 
 try:
     from robosuite.wrappers.gym_wrapper import GymWrapper
-except:
-    print("Warning: make sure gym is installed if you want to use the GymWrapper.")
+except ImportError:
+    # GymWrapper is optional. Avoid printing during robosuite import.
+    GymWrapper = None
